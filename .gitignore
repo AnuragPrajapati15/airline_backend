@@ -1,0 +1,14 @@
+touch .gitignore
+
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+db.sqlite3
+media/
+staticfiles/
+.idea/
+.vscode/
+
+*__pycache__
